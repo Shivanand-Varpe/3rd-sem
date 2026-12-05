@@ -1,82 +1,39 @@
 {
-    "tasks": [
-        {
-            "type": "cppbuild",
-            "label": "C/C++: gcc.exe build active file",
-            "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
-            "args": [
-                "-fdiagnostics-color=always",
-                "-g",
-                "-std=c11",
-                "-Wall",
-                "-Wextra",
-                "${file}",
-                "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
-            ],
-            "options": {
-                "cwd": "${fileDirname}"
-            },
-            "problemMatcher": [
-                "$gcc"
-            ],
-            "group": {
-                "kind": "build",
-                "isDefault": true
-            },
-            "detail": "Build the active C file with GCC."
-        },
-        {
-            "type": "cppbuild",
-            "label": "C/C++: g++.exe build active file",
-            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
-            "args": [
-                "-fdiagnostics-color=always",
-                "-g",
-                "-std=c++17",
-                "-Wall",
-                "-Wextra",
-                "${file}",
-                "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
-            ],
-            "options": {
-                "cwd": "${fileDirname}"
-            },
-            "problemMatcher": [
-                "$gcc"
-            ],
-            "group": "build",
-            "detail": "Build the active C++ file with G++."
-        },
-        {
-            "type": "shell",
-            "label": "Open Turbo C++ IDE in DOSBox",
-            "command": "C:\\TURBOC3\\Turbo C++\\DOSBox-0.74\\DOSBox.exe",
-            "args": [
-                "-conf",
-                "${workspaceFolder}\\.vscode\\dosbox-tc.conf"
-            ],
-            "options": {
-                "cwd": "${workspaceFolder}"
-            },
-            "problemMatcher": [],
-            "detail": "Launch Turbo C++ IDE inside DOSBox."
-        },
-        {
-            "type": "shell",
-            "label": "Build and Run PR1.CPP in DOSBox",
-            "command": "C:\\TURBOC3\\Turbo C++\\DOSBox-0.74\\DOSBox.exe",
-            "args": [
-                "-conf",
-                "${workspaceFolder}\\.vscode\\dosbox-pr1.conf"
-            ],
-            "options": {
-                "cwd": "${workspaceFolder}"
-            },
-            "problemMatcher": [],
-            "detail": "Compile and run PR1.CPP inside DOSBox using Turbo C++."
-        }
-    ],
-    "version": "2.0.0"
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build C++ (g++)",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-g",
+        "-std=c++20",
+        "-Wall",
+        "${file}",
+        "-o",
+        "${fileDirname}/${fileBasenameNoExtension}"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Build C (gcc)",
+      "type": "shell",
+      "command": "gcc",
+      "args": [
+        "-g",
+        "-std=c17",
+        "-Wall",
+        "${file}",
+        "-o",
+        "${fileDirname}/${fileBasenameNoExtension}",
+        "-lm"
+      ],
+      "group": "build",
+      "problemMatcher": ["$gcc"]
+    }
+  ]
 }
