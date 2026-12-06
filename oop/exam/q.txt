@@ -1,0 +1,69 @@
+Unit II — Classes, Objects & Constructors
+    Array of Objects with Filter (24225 — Q6c, 6M): Declare a class staff with data members
+    name and department. Accept data for 10 staff members and display the names of staff 
+    belonging to the "CM" department.   
+
+    Array of Objects (24225 — Q2b, 4M): Declare a class mobile having data members
+    price and model_number. Accept and display data for 10 objects. 
+
+    Constructor Initialization (24225 — Q3b, 4M): Declare a class distance having data members
+    km, meter, cm, and mm. Accept and display data for one object using a constructor.   
+
+    Constructor and Destructor (12526 — Q6a, 6M): Develop a C++ program that includes 
+    both a constructor and a destructor. 
+
+Unit III — Inheritance
+
+    Single Inheritance (25226 — Q2d, 4M): 
+    Implement single inheritance where base class Customer (Name, Phone no.)
+    is inherited by derived class Depositor (Account no., balance).   
+
+    Single Inheritance with Matching Member Names (25226 — Q4e, 4M): 
+    Declare a class college with name and code attributes. 
+    Derive a new class student with member name.
+    Accept and display details of one student along with college data.   
+
+    Multiple Inheritance for Two Objects (12425 — Q5b, 6M): 
+    Implement multiple inheritance where Subject1 (Marks1) and Subject2 
+    (Marks2) are inherited by Result (Total). 
+    Accept and display data for two objects of class Result.   
+
+    Multiple Inheritance with Shared Names (24225 — Q2c, 4M): 
+    Implement multiple inheritance where Employee (Name, id, contact_no) and 
+    Customer (Name, Address, contact_no) are inherited by Company (Name, location).   
+
+    Multiple + Hierarchical Inheritance (24225 — Q5a, 6M): 
+    Implement the relationship where Polygon (protected: height,
+    width; public: void read(int a, int b)) and Output 
+    (public: void output(int)) are both inherited by Rectangle 
+    (public: int area()) and Triangle (public: int area()).   
+    
+    Multiple Base Constructors & Single Derived Constructor (12425 — Q6b, 6M): 
+    Show the use of multiple constructors in a base class and a single constructor
+    in a derived class by creating one object.
+
+Unit IV — Pointers & Polymorphism
+
+    this Pointer (12526 — Q4c, 4M): 
+    Write a C++ program to demonstrate the use of the this pointer.   
+
+    Function Overloading (24225 — Q2d, 4M): 
+    Overload an add function to add two integer numbers and two float numbers.   
+    Unary Operator Overloading (24225 — Q5c & 12526 — Q3b, 6M): 
+    Overload the unary minus (-) operator using a member function to negate data member values.   
+
+    Binary Operator Overloading (12425 — Q6a, 6M): 
+    Overload a binary operator to operate on class objects 
+    (note: the paper prints "binary ++", a common typo—practice 
+    overloading binary + for two objects and unary ++ as a backup). 
+
+Unit V — File Operations
+
+    Copy File Contents (12425 — Q6c & 25226 — Q6b, 6M): 
+    Write a C++ program to copy the contents of ABC.txt to PQR.txt.   
+
+    Count Lines in a File (12526 — Q6b, 6M): 
+    Write a C++ program to count the number of lines in a file.   
+
+    End-of-File Detection (24225 — Q3a, 4M): 
+    Develop a C++ program to check detection of end-of-file (eof()) while reading data.
